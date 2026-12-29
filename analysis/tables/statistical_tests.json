@@ -1,0 +1,28 @@
+{
+  "era_stance_kruskal": {
+    "H": 5.185,
+    "p": 0.07485
+  },
+  "ai_intensity_trend": {
+    "tau": 0.1,
+    "p": 0.0
+  },
+  "genai_surge": {
+    "pre_pct": 0.3,
+    "post_pct": 15.7,
+    "U": 204577.0,
+    "p": 0.0
+  },
+  "jurisdiction_stance_kruskal": {
+    "H": 10.489,
+    "p": 0.105495
+  },
+  "stance_trend": {
+    "tau": -0.068,
+    "p": 0.000877
+  },
+  "xai_trend": {
+    "tau": 0.556,
+    "p": 0.028609
+  }
+}
